@@ -1,0 +1,40 @@
+body {
+  padding: 20px;
+  background-color: #52194f;
+  color: whitesmoke;
+}
+.box {
+  width: 150px;
+  height: 150px;
+  background-color: rgb(251, 213, 23);
+  margin: 40px;
+  transition: 1s;
+  transition-delay: 0.1s;
+  margin-left: 60px;
+  border: #180b39 solid 1px;
+
+}
+.box:hover {
+  width: 200px;
+  height: 200px;
+  background-color: rgb(14, 219, 188);
+  transform: rotate(45deg);
+  border-radius: 100px;
+}
+.list {
+ display: flex;
+ gap: 20px;
+ list-style: none;
+}
+.item {
+ padding: 5px 20px;
+transition: all 0.2s ease-in-out;
+}
+.item:hover {
+background-color: rgb(41, 9, 115);
+  color: white;
+  cursor: pointer;
+ border: 1px solid #080412;
+  transform: translateY(-10px);
+
+}
